@@ -1,7 +1,7 @@
 Sentry Overhaul makes many changes to vanilla terraria, which are listed below
 
 Weapon Changes:
-|Item|Sentry Overhaul Stats|
+|Item|Changes|
 |-|-|
 |Flameburst Rod|17 -> 25 damage<br>Faster projectile speed|
 |Ballista Rod|30 -> 35 damage<br>30 -> 45 use time<br>5 -> 10 mana|
